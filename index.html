@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="el" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Best Service - Advanced Car Engineering στον Πειραιά. Εξειδικευμένο service Smart, προηγμένη τηλεμετρία και ψηφιακή διάγνωση.">
+    <title>Best Service | Expert Car Engineering Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .tech-font { font-family: 'Space Grotesk', sans-serif; }
+        .global-bg {
+            background-image: linear-gradient(to bottom, rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.9)), 
+                              url('https://images.pexels.com/photos/2244746/pexels-photo-2244746.jpeg?auto=compress&cs=tinysrgb&w=1920&q=80');
+        }
+    </style>
+</head>
+
+<style>
+.bs-logo {
+    width: 190px;
+    height: 70px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    /* automotive / garage metal base */
+    background:
+        linear-gradient(145deg, #0b1220, #05070d),
+        radial-gradient(circle at top left, rgba(14,165,233,0.25), transparent 60%);
+
+    border: 1px solid rgba(14, 165, 233, 0.35);
+
+    box-shadow:
+        inset 0 0 12px rgba(255,255,255,0.04),
+        inset 0 0 20px rgba(14,165,233,0.12),
+        0 0 18px rgba(0,0,0,0.6);
+
+    position: relative;
+    overflow: hidden;
+
+    transition: 0.25s ease;
+}
+
+/* blueprint / engineering grid */
+.bs-logo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+
+    background-size: 14px 14px;
+    opacity: 0.12;
+}
+
+/* racing stripe (performance shop identity) */
+.bs-logo::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 4px;
+    height: 100%;
+
+    background: linear-gradient(to bottom, #22d3ee, #0ea5e9, #f97316);
+}
+
+/* hover = engine boost feel */
+.bs-logo:hover {
+    transform: scale(1.05);
+    box-shadow:
+        0 0 25px rgba(14,165,233,0.35),
+        inset 0 0 18px rgba(14,165,233,0.18);
+}
+
+/* TEXT */
+.bs-logo span {
+    font-family: "Arial Black", Arial, sans-serif;
+    font-weight: 900;
+    position: relative;
+    z-index: 2;
+    line-height: 1.1;
+}
+
+/* BEST (top line) */
+.bs-b {
+    font-size: 18px;
+    color: #e5e7eb;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 0 0 8px rgba(255,255,255,0.15);
+}
+
+/* SERVICE (bottom line) */
+.bs-s {
+    font-size: 18px;
+    color: #22d3ee;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow:
+        0 0 10px rgba(34,211,238,0.4),
+        0 0 18px rgba(249,115,22,0.15);
+}
+
+/* responsive */
+@media (max-width: 768px) {
+    .bs-logo {
+        width: 160px;
+        height: 60px;
+    }
+
+    .bs-b,
+    .bs-s {
+        font-size: 15px;
+    }
+}
+</style>
+<body class="global-bg bg-cover bg-center bg-no-repeat bg-fixed text-slate-100 antialiased selection:bg-cyan-500 selection:text-slate-950 min-h-screen">
+
+    <div class="bg-slate-900/90 border-b border-slate-800/80 text-[11px] py-2 px-4 sticky top-0 z-50 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto flex justify-center sm:justify-between items-center tech-font tracking-wider">
+            <div class="hidden sm:flex items-center gap-2 text-slate-400">
+                <span><i class="fa-solid fa-location-dot text-cyan-500"></i> Τζαβέλλα 61, Πειραιάς</span>
+            </div>
+            <div>
+                <a href="tel:2130419102" class="text-amber-400 hover:text-amber-300 font-bold"><i class="fa-solid fa-phone-volume"></i> 21 3041 9102</a>
+            </div>
+        </div>
+    </div>
+
+   <header class="bg-slate-950/80 border-b border-slate-900/60 backdrop-blur-xl sticky top-[33px] sm:top-[37px] z-40">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+
+        <!-- LOGO -->
+   <a href="#home" class="flex items-center gap-3 shrink-0">
+
+    <!-- Logo Image (fully responsive) -->
+    <img
+        src="https://res.cloudinary.com/x1pm0y43/image/upload/v1783342342/ChatGPT_Image_6_%CE%99%CE%BF%CF%85%CE%BB_2026__03_43_24_%CE%BC.%CE%BC.-removebg-preview_1_umaoo2.png"
+        alt="Best Service Logo"
+        class="
+            w-auto object-contain
+            h-12 sm:h-14 md:h-16 lg:h-20 xl:h-24 2xl:h-28
+            opacity-80 hover:opacity-100
+            transition duration-300 ease-out
+            drop-shadow-md hover:drop-shadow-xl
+        "
+    />
+
+</a>
+
+        <!-- DESKTOP NAV -->
+        <nav class="hidden lg:flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider tech-font">
+            <a href="#home" class="px-3 py-1.5 rounded-lg text-cyan-400 bg-cyan-500/10 border border-cyan-500/20">Αρχική</a>
+            <a href="#philosophy" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition">Η Φιλοσοφία μας</a>
+            <a href="#expert-capabilities" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition">Εξειδίκευση</a>
+            <a href="#unified-dashboard" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition">Control Dashboard</a>
+            <a href="#services" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition">Υπηρεσίες</a>
+            <a href="#reviews" class="px-3 py-1.5 rounded-lg text-slate-400 hover:text-white transition">Κριτικές</a>
+
+            <a href="#contact"
+               class="ml-2 px-4 py-2 bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 rounded-lg hover:from-cyan-400 hover:to-blue-500 transition shadow-md">
+                Ραντεβού
+            </a>
+        </nav>
+
+        <!-- MOBILE BUTTON -->
+        <button id="menuBtn" class="lg:hidden text-slate-400 hover:text-white p-2">
+            <i class="fa-solid fa-bars-staggered text-2xl"></i>
+        </button>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div id="mobileMenu"
+         class="hidden lg:hidden border-t border-slate-900 bg-slate-950/95 px-4 py-4 space-y-2 tech-font text-xs uppercase font-bold tracking-wider backdrop-blur-lg">
+
+        <a href="#home" class="block px-4 py-2.5 rounded-lg bg-cyan-500/10 text-cyan-400">Αρχική</a>
+        <a href="#philosophy" class="block px-4 py-2.5 rounded-lg text-slate-400 hover:text-white">Η Φιλοσοφία μας</a>
+        <a href="#expert-capabilities" class="block px-4 py-2.5 rounded-lg text-slate-400 hover:text-white">Εξειδίκευση</a>
+        <a href="#unified-dashboard" class="block px-4 py-2.5 rounded-lg text-slate-400 hover:text-white">Control Dashboard</a>
+        <a href="#services" class="block px-4 py-2.5 rounded-lg text-slate-400 hover:text-white">Υπηρεσίες</a>
+        <a href="#reviews" class="block px-4 py-2.5 rounded-lg text-slate-400 hover:text-white">Κριτικές</a>
+
+        <a href="#contact"
+           class="block px-4 py-3 text-center bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 rounded-xl mt-4">
+            Ραντεβού
+        </a>
+    </div>
+</header>
+
+    <section id="home" class="py-16 md:py-24 max-w-7xl mx-auto px-4 border-b border-slate-900/60">
+        <div class="max-w-4xl space-y-6">
+                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1] tech-font">
+                Η Μηχανολογία Συναντά την <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-amber-400">Ψηφιακή Ακρίβεια.</span>
+            </h1>
+            <p class="text-slate-200 text-base font-light leading-relaxed max-w-2xl">
+                Στο εργαστήριο της Best Service στον Πειραιά, επαναπροσδιορίζουμε τη συντήρηση. Οι εξειδικευμένοι μηχανικοί μας συνδυάζουν την κλασική μηχανολογία με ψηφιακά συστήματα ελέγχου επόμενης γενιάς.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 pt-2 tech-font text-xs uppercase font-bold tracking-wider">
+                <a href="#unified-dashboard" class="px-6 py-4 bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 rounded-xl text-center shadow-lg transition hover:opacity-90">
+                    Ανοιγμα Κεντρικου Dashboard
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="philosophy" class="py-20 max-w-7xl mx-auto px-4 border-b border-slate-900/60">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-4">
+                <span class="text-xs font-bold text-cyan-400 uppercase tracking-widest tech-font">Βασική φιλοσοφία μας</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight tech-font">Προληπτική Μηχανική Ανάλυση αντί για Απλή Επισκευή</h2>
+                <p class="text-slate-300 text-sm font-light leading-relaxed">
+                    Στην Best Service, πιστεύουμε ότι ένα σύγχρονο αυτοκίνητο δεν απαιτεί απλά αντικατάσταση ανταλλακτικών, αλλά βαθιά κατανόηση των θερμοδυναμικών και ηλεκτρονικών του συστημάτων. Η προσέγγισή μας βασίζεται στα πρότυπα των κατασκευαστών, χρησιμοποιώντας διαγνωστικά εργαλεία αιχμής που μας επιτρέπουν να εντοπίζουμε μικρο-αστοχίες πριν αυτές εξελιχθούν σε δαπανηρές βλάβες.
+                </p>
+                <p class="text-slate-300 text-sm font-light leading-relaxed">
+                    Κάθε όχημα που εισέρχεται στο εργαστήριό μας αντιμετωπίζεται ως ένα ενιαίο τεχνολογικό οικοσύστημα. Αναλύουμε τα δεδομένα ιστορικού χρήσης, τις καταπονήσεις των υλικών και τις συνθήκες κίνησης στην πόλη του Πειραιά και της Αθήνας, προσφέροντας εξατομικευμένες λύσεις συντήρησης.
+                </p>
+            </div>
+            <div class="bg-slate-900/40 border border-slate-800 p-6 rounded-2xl grid grid-cols-2 gap-4 text-xs tech-font">
+                <div class="p-4 bg-slate-950 rounded-xl border border-slate-900">
+                    <i class="fa-solid fa-microchip text-cyan-400 text-lg mb-2"></i>
+                    <h4 class="font-bold text-white mb-1">OEM Protocols</h4>
+                    <p class="text-slate-400 font-light text-[11px]">Απόλυτη συμμόρφωση με τις εργοστασιακές οδηγίες των εργασιών.</p>
+                </div>
+                <div class="p-4 bg-slate-950 rounded-xl border border-slate-900">
+                    <i class="fa-solid fa-chart-line text-amber-400 text-lg mb-2"></i>
+                    <h4 class="font-bold text-white mb-1">Predictive Analytics</h4>
+                    <p class="text-slate-400 font-light text-[11px]">Πρόβλεψη φθοράς εξαρτημάτων με βάση τα χιλιόμετρα και τη χρήση.</p>
+                </div>
+                <div class="p-4 bg-slate-950 rounded-xl border border-slate-900">
+                    <i class="fa-solid fa-flask text-emerald-400 text-lg mb-2"></i>
+                    <h4 class="font-bold text-white mb-1">Fluid Dynamics</h4>
+                    <p class="text-slate-400 font-light text-[11px]">Έλεγχος και χημική ανάλυση υγρών φρένων, ψύξης και λίπανσης.</p>
+                </div>
+                <div class="p-4 bg-slate-950 rounded-xl border border-slate-900">
+                    <i class="fa-solid fa-gauge-high text-rose-400 text-lg mb-2"></i>
+                    <h4 class="font-bold text-white mb-1">Stress Testing</h4>
+                    <p class="text-slate-400 font-light text-[11px]">Δυναμικές δοκιμές υπό ελεγχόμενο φορτίο για επιβεβαίωση της επισκευής.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="expert-capabilities" class="py-20 max-w-7xl mx-auto px-4 border-b border-slate-900/60">
+        <div class="max-w-3xl mb-10 space-y-2">
+            <span class="text-xs font-bold text-amber-500 tracking-widest tech-font uppercase">Τομείς Δραστηριοτήτων</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight tech-font">Εξειδικευμένες Δυνατότητες Υποστήριξης Οχημάτων</h2>
+            <p class="text-slate-300 text-sm font-light">
+                Διαθέτουμε βαθιά εξειδίκευση σε απαιτητικά οχήματα πόλης, με έμφαση στην πλατφόρμα των Smart (Fortwo, Forfour, Roadster), καθώς και σε υπερτροφοδοτούμενους (Turbo) κινητήρες μικρού κυβισμού.
+            </p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6 text-xs leading-relaxed">
+            <div class="bg-slate-950 p-5 rounded-xl border border-slate-900 space-y-3">
+                <span class="text-cyan-400 font-bold tracking-widest block tech-font">01 / SMART ACTUATOR LAB</span>
+                <p class="text-slate-300 font-light">
+                    Τα automatic και σειριακά κιβώτια ταχυτήτων των Smart απαιτούν χειρουργική ακρίβεια. Αναλαμβάνουμε τον πλήρη καθαρισμό, τη λίπανση, τη μηχανική ευθυγράμμιση και την ηλεκτρονική εκμάθηση (calibration) του συμπλέκτη και του actuator, εξαλείφοντας πλήρως τα ενοχλητικά «κλωτσήματα» και τις καθυστερήσεις στις αλλαγές.
+                </p>
+            </div>
+            <div class="bg-slate-950 p-5 rounded-xl border border-slate-900 space-y-3">
+                <span class="text-amber-400 font-bold tracking-widest block tech-font">02 / TURBOCHARGER REBUILDS</span>
+                <p class="text-slate-300 font-light">
+                    Οι κινητήρες μικρού κυβισμού λειτουργούν σε υψηλές θερμοκρασίες, καταπονώντας την τουρμπίνα. Πραγματοποιούμε δυναμικό έλεγχο πιέσεων, έλεγχο της wastegate, αντικατάσταση φθαρμένων τσιμουχών και άξονα, εξασφαλίζοντας ότι το turbo σας αποδίδει το μέγιστο χωρίς απώλειες λαδιού ή λευκό/μπλε καπνό.
+                </p>
+            </div>
+            <div class="bg-slate-950 p-5 rounded-xl border border-slate-900 space-y-3">
+                <span class="text-emerald-400 font-bold tracking-widest block tech-font">03 / CAN-BUS & ELECTRICAL</span>
+                <p class="text-slate-300 font-light">
+                    Τα σύγχρονα ηλεκτρονικά προβλήματα απαιτούν ανάλυση του δικτύου CAN-BUS. Εντοπίζουμε βραχυκυκλώματα, προβλήματα επικοινωνίας μεταξύ των εγκεφάλων (SAM, ECU, ESP) και επιδιορθώνουμε περίπλοκες ηλεκτρολογικές βλάβες που συχνά προκαλούν τυχαίες ενδείξεις σφαλμάτων στο ταμπλό.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="unified-dashboard" class="py-20 max-w-7xl mx-auto px-4 border-b border-slate-900/60">
+        <div class="mb-8 space-y-2">
+            <span class="text-xs font-bold text-cyan-400 uppercase tracking-widest tech-font">// ALL-IN-ONE REAL-TIME CONTROL HUB</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight tech-font">Live Diagnostics & Cost Control Center</h2>
+            <p class="text-slate-300 text-sm font-light max-w-3xl">
+                Επιλέξτε ένα σύμπτωμα ή αλλάξτε τα χιλιόμετρα. Η ψηφιακή διάγνωση βλαβών εκδίδεται και οι απαραίτητες εργασίες επιλέγονται αυτόματα με έξυπνα, διαδραστικά εφέ στο κοστολόγιο.
+            </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+            
+            <div class="lg:col-span-7 space-y-6">
+                
+                <div class="bg-slate-900/80 border border-slate-800 p-5 sm:p-6 rounded-2xl space-y-4 shadow-xl transition-all duration-300 hover:border-slate-700">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider tech-font mb-2">
+                            <i class="fa-solid fa-magnifying-glass-chart text-cyan-400"></i> Βήμα 1: Επιλογή Συμπτώματος ή Ένδειξης Σφάλματος
+                        </label>
+                        <select id="symptomInput" onchange="toggleCustomSymptom(); simulateUnifiedDiagnostics()" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3.5 text-xs sm:text-sm text-slate-200 focus:outline-none focus:border-cyan-500 tech-font transition-all">
+                            <option value="none">-- Επιλέξτε Ένδειξη για Ανάλυση --</option>
+                            <option value="smoke">Λευκός/Μπλε καπνός από την εξάτμιση (Smart Turbo)</option>
+                            <option value="checkEngine">Αναβοσβήνει Check Engine / Ρετάρισμα στο ρελαντί</option>
+                            <option value="ac">Μειωμένη απόδοση ψύξης A/C / Περίεργη οσμή</option>
+                            <option value="brakes">Σφύριγμα ή τρέμουλο στο τιμόνι κατά το φρενάρισμα</option>
+                            <option value="gears">Καθυστέρηση ή «κλώτσημα» στην αλλαγή (Smart Actuator)</option>
+                            <option value="custom">Άλλο / Custom Σύμπτωμα...</option>
+                        </select>
+                    </div>
+
+                    <div id="customSymptomContainer" class="hidden transition-all duration-300 space-y-2">
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-wider tech-font">
+                            Περιγράψτε το πρόβλημα (Core Engine Keywords Enabled):
+                        </label>
+                        <textarea id="customSymptomInput" 
+                                  oninput="simulateUnifiedDiagnostics()" 
+                                  placeholder="Πληκτρολογήστε εδώ το σύμπτωμα..." 
+                                  class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-xs sm:text-sm text-slate-200 focus:outline-none focus:border-cyan-500 tech-font transition-all h-20 resize-none"></textarea>
+                    </div>
+
+                    <div class="bg-slate-950 p-4 rounded-xl border border-slate-850 space-y-3 text-xs tech-font transition-all duration-500">
+                        <div class="flex flex-col sm:flex-row justify-between sm:items-center border-b border-slate-900 pb-2 gap-1">
+                            <span class="text-slate-400">Πιθανή Αιτία:</span>
+                            <span id="diagCause" class="font-bold text-white transition-all duration-300">Καμία ένδειξη επιλεγμένη...</span>
+                        </div>
+                        <div class="flex flex-col sm:flex-row justify-between sm:items-center border-b border-slate-900 pb-2 gap-1">
+                            <span class="text-slate-400">Προτεινόμενη Μηχανολογική Διόρθωση:</span>
+                            <span id="diagAction" class="font-bold text-amber-400 transition-all duration-300">---</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900/80 border border-slate-800 p-5 sm:p-6 rounded-2xl space-y-4 shadow-xl transition-all duration-300 hover:border-slate-700">
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center tech-font text-xs font-bold uppercase">
+                            <span class="text-slate-400">Βήμα 2: Χιλιόμετρα από το Τελευταίο Service:</span>
+                            <span id="kmDisplay" class="text-cyan-400 text-sm font-black">10.000 χλμ</span>
+                        </div>
+                        <input type="range" id="kmSlider" min="1000" max="50000" step="1000" value="10000" oninput="handleUnifiedLeftChange()" class="w-full accent-cyan-500 h-2 bg-slate-950 rounded-lg cursor-pointer">
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-4 tech-font text-[11px] pt-2 border-t border-slate-850">
+                        <div class="space-y-1">
+                            <div class="flex justify-between text-slate-400">
+                                <span>Ζωή Τακουνιών Φρένου:</span>
+                                <span id="brakeStatus" class="text-emerald-400 font-bold">75%</span>
+                            </div>
+                            <div class="w-full bg-slate-950 h-1.5 rounded-full overflow-hidden">
+                                <div id="brakeBar" class="bg-gradient-to-r from-cyan-500 to-blue-500 h-full transition-all duration-500" style="width: 75%;"></div>
+                            </div>
+                        </div>
+                        <div class="space-y-1">
+                            <div class="flex justify-between text-slate-400">
+                                <span>Απόσταση Ακινητοποίησης:</span>
+                                <span id="radarDistanceText" class="text-amber-400 font-bold">12μ</span>
+                            </div>
+                            <div class="w-full bg-slate-950 h-1.5 rounded-full overflow-hidden">
+                                <div id="radarBar" class="bg-gradient-to-r from-amber-500 to-orange-500 h-full transition-all duration-500" style="width: 30%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center bg-slate-950 p-3 rounded-xl border border-slate-850 text-xs tech-font">
+                        <div class="flex items-center gap-2">
+                            <span class="text-slate-400 text-[11px]">Ημερομηνία Service:</span>
+                            <input type="date" id="lastServiceDate" onchange="handleUnifiedLeftChange()" class="bg-slate-900 border border-slate-800 rounded-lg px-2 py-1 text-slate-200 text-xs focus:outline-none focus:border-cyan-500">
+                        </div>
+                        <div class="text-right">
+                            <span id="countdownDisplay" class="text-cyan-400 font-black">---</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 bg-slate-900/80 border border-slate-800 p-5 sm:p-6 rounded-2xl space-y-4 shadow-xl relative transition-all duration-300 hover:border-slate-700">
+                <div class="flex justify-between items-center mb-1">
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest tech-font">Προτεινόμενες Εργασίες & Κοστολόγιο</span>
+                    <button onclick="resetUnifiedCalculator()" class="text-[10px] bg-slate-950 hover:bg-rose-950/30 text-slate-400 hover:text-rose-400 border border-slate-800 px-2.5 py-1 rounded-md transition font-bold tech-font">
+                        <i class="fa-solid fa-rotate-left mr-1"></i> Reset
+                    </button>
+                </div>
+                
+                <div class="space-y-2.5 tech-font text-xs">
+                    <label class="flex items-center justify-between p-3 bg-slate-950 rounded-xl cursor-pointer border border-slate-900 hover:border-cyan-500/30 transition-all duration-300">
+                        <span class="flex items-center gap-2.5 text-slate-200">
+                            <input type="checkbox" id="check-oil" value="65" data-name="Oil Service & Φίλτρο (Liqui Moly)" data-time="40" class="service-check rounded text-cyan-500 focus:ring-0" onchange="recalculateUnifiedTotals()"> Oil Service & Φίλτρο (Liqui Moly)
+                        </span>
+                        <span class="text-cyan-400 font-bold">65€</span>
+                    </label>
+                    <label class="flex items-center justify-between p-3 bg-slate-950 rounded-xl cursor-pointer border border-slate-900 hover:border-cyan-500/30 transition-all duration-300">
+                        <span class="flex items-center gap-2.5 text-slate-200">
+                            <input type="checkbox" id="check-scan" value="40" data-name="Ψηφιακή Διάγνωση & OBD Scan" data-time="20" class="service-check rounded text-cyan-500 focus:ring-0" onchange="recalculateUnifiedTotals()"> Ψηφιακή Διάγνωση & OBD Scan
+                        </span>
+                        <span class="text-cyan-400 font-bold">40€</span>
+                    </label>
+                    <label class="flex items-center justify-between p-3 bg-slate-950 rounded-xl cursor-pointer border border-slate-900 hover:border-cyan-500/30 transition-all duration-300">
+                        <span class="flex items-center gap-2.5 text-slate-200">
+                            <input type="checkbox" id="check-ac" value="55" data-name="Συντήρηση A/C & Πλήρωση Φρέον" data-time="45" class="service-check rounded text-cyan-500 focus:ring-0" onchange="recalculateUnifiedTotals()"> Σύστημα A/C & Πλήρωση Φρέον
+                        </span>
+                        <span class="text-cyan-400 font-bold">55€</span>
+                    </label>
+                    <label class="flex items-center justify-between p-3 bg-slate-950 rounded-xl cursor-pointer border border-slate-900 hover:border-cyan-500/30 transition-all duration-300">
+                        <span class="flex items-center gap-2.5 text-slate-200">
+                            <input type="checkbox" id="check-brakes" value="50" data-name="Αντικατάσταση Εμπρός Τακάκια" data-time="50" class="service-check rounded text-cyan-500 focus:ring-0" onchange="recalculateUnifiedTotals()"> Αντικατάσταση Εμπρός Τακάκια
+                        </span>
+                        <span class="text-cyan-400 font-bold">50€</span>
+                    </label>
+                </div>
+
+                <div class="bg-slate-950 p-4 rounded-xl border border-slate-850 flex justify-between items-center tech-font text-xs">
+                    <div>
+                        <span class="text-slate-400 block font-medium uppercase tracking-wider text-[9px]">Συνολικό Κόστος Πρωτοκόλλου:</span>
+                        <span id="calcTotal" class="text-2xl font-black text-emerald-400 transition-all duration-300">0€</span>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-slate-400 block font-medium uppercase tracking-wider text-[9px]">Εκτιμώμενη Διάρκεια:</span>
+                        <span id="calcTime" class="text-sm font-bold text-white transition-all duration-300">0 λεπτά</span>
+                    </div>
+                </div>
+
+                <a href="#contact" class="block text-center w-full py-3 bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-bold uppercase tracking-wider text-xs rounded-xl shadow-md hover:opacity-90 transition tech-font">
+                    Κλειστε Ραντεβου για τις Επιλεγμενες Εργασιες
+                </a>
+            </div>
+        </div>
+    </section>
+
+ <!-- EXPANDED SERVICES SECTION -->
+    <section id="services" class="py-20 max-w-7xl mx-auto px-4 border-b border-slate-900/60">
+        <div class="max-w-3xl mb-12 space-y-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-500 tech-font">Οι Υπηρεσίες μας</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight tech-font">Τεχνικές Υπηρεσίες Ακριβείας</h2>
+            <p class="text-slate-300 text-sm font-light">
+                Το εργαστήριό μας προσφέρει ένα ολοκληρωμένο φάσμα εξειδικευμένων υπηρεσιών. Κάθε διαδικασία εκτελείται με απόλυτη προσήλωση στη λεπτομέρεια και τη χρήση πιστοποιημένων αναλώσιμων κορυφαίας ποιότητας.
+            </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-slate-900/80 p-6 rounded-xl border border-slate-800 hover:border-cyan-500/30 transition flex flex-col justify-between">
+                <div class="space-y-2">
+                    <i class="fa-solid fa-oil-can text-xl text-cyan-400 mb-1 block"></i>
+                    <h3 class="text-base font-bold text-white tech-font">Advanced Fluids Lab</h3>
+                    <p class="text-slate-300 text-xs font-light leading-relaxed">
+                        Η σωστή λίπανση είναι η καρδιά της μακροζωίας του κινητήρα. Χρησιμοποιούμε αποκλειστικά κορυφαία λιπαντικά (Liqui Moly, Motul) που πληρούν τις αυστηρότερες προδιαγραφές MB 229.51/229.52. Η αλλαγή περιλαμβάνει πάντα αντικατάσταση φίλτρου και έλεγχο μαγνητικής τάπας για μεταλλικά υπολείμματα.
+                    </p>
+                </div>
+                <span class="text-[10px] text-cyan-500 font-bold tracking-wider uppercase tech-font mt-4">Προστασία Κινητήρα</span>
+            </div>
+            
+            <div class="bg-slate-900/80 p-6 rounded-xl border border-slate-800 hover:border-cyan-500/30 transition flex flex-col justify-between">
+                <div class="space-y-2">
+                    <i class="fa-solid fa-network-wired text-xl text-cyan-400 mb-1 block"></i>
+                    <h3 class="text-base font-bold text-white tech-font">ECU Deep Scan & CAN-BUS</h3>
+                    <p class="text-slate-300 text-xs font-light leading-relaxed">
+                        Πραγματοποιούμε βαθύ ψηφιακό έλεγχο και σκανάρισμα όλων των εγκεφάλων του οχήματος. Δεν σβήνουμε απλά κωδικούς βλαβών (DTCs), αλλά αναλύουμε τα freeze frame δεδομένα για να βρούμε την ακριβή ρίζα του προβλήματος σε αισθητήρες, ανάφλεξη ή φθορά.
+                    </p>
+                </div>
+                <span class="text-[10px] text-cyan-500 font-bold tracking-wider uppercase tech-font mt-4">Διάγνωση Εγκεφάλων</span>
+            </div>
+
+            <div class="bg-slate-900/80 p-6 rounded-xl border border-slate-800 hover:border-cyan-500/30 transition flex flex-col justify-between">
+                <div class="space-y-2">
+                    <i class="fa-solid fa-snowflake text-xl text-cyan-400 mb-1 block"></i>
+                    <h3 class="text-base font-bold text-white tech-font">Climate Systems Maintenance</h3>
+                    <p class="text-slate-300 text-xs font-light leading-relaxed">
+                        Η συντήρηση του A/C περιλαμβάνει πλήρη εκκένωση του κυκλώματος, vacuum test για τον εντοπισμό μικροδιαρροών, προσθήκη ειδικού φωσφορίζοντος UV tracer, αντικατάσταση του λαδιού του κομπρεσέρ και ακριβή πλήρωση με φρέον R134a/R1233zd, καθώς και απολύμανση αεραγωγών.
+                    </p>
+                </div>
+                <span class="text-[10px] text-cyan-500 font-bold tracking-wider uppercase tech-font mt-4">Συστήματα Κλιματισμού</span>
+            </div>
+
+            <div class="bg-slate-900/80 p-6 rounded-xl border border-slate-800 hover:border-cyan-500/30 transition flex flex-col justify-between">
+                <div class="space-y-2">
+                    <i class="fa-solid fa-car-burst text-xl text-cyan-400 mb-1 block"></i>
+                    <h3 class="text-base font-bold text-white tech-font">Braking System Calibration</h3>
+                    <p class="text-slate-300 text-xs font-light leading-relaxed">
+                        Το σύστημα πέδησης ελέγχεται με ψηφιακό μικρόμετρο για τη φθορά των δίσκων. Η αντικατάσταση στα τακάκια (Brembo, Ferodo, ATE) συνοδεύεται από καθαρισμό των δαγκανών, λίπανση των πείρων ολίσθησης με ειδικό γραράσο σιλικόνης και εξαέρωση των υγρών φρένων με ψηφιακό πιεστικό.
+                    </p>
+                </div>
+                <span class="text-[10px] text-cyan-500 font-bold tracking-wider uppercase tech-font mt-4">Συστήματα Πέδησης</span>
+            </div>
+
+            <div class="bg-slate-900/80 p-6 rounded-xl border border-slate-800 hover:border-cyan-500/30 transition flex flex-col justify-between">
+                <div class="space-y-2">
+                    <i class="fa-solid fa-gears text-xl text-cyan-400 mb-1 block"></i>
+                    <h3 class="text-base font-bold text-white tech-font">Transmission & Actuators</h3>
+                    <p class="text-slate-300 text-xs font-light leading-relaxed">
+                        Εξειδικευμένο service σε ημιαυτόματα κιβώτια. Περιλαμβάνει την αλλαγή βαλβολινών υψηλών προδιαγραφών, τον έλεγχο της πλεξούδας του actuator για φθορές από τριβή και τη δυναμική ρύθμιση του σημείου σύμπλεξης μέσω διαγνωστικού λογισμικού για βελούδινες αλλαγές.
+                    </p>
+                </div>
+                <span class="text-[10px] text-cyan-500 font-bold tracking-wider uppercase tech-font mt-4">Κιβώτια Ταχυτήτων</span>
+            </div>
+
+            <div class="bg-slate-900/80 p-6 rounded-xl border border-slate-800 hover:border-cyan-500/30 transition flex flex-col justify-between">
+                <div class="space-y-2">
+                    <i class="fa-solid fa-wrench text-xl text-cyan-400 mb-1 block"></i>
+                    <h3 class="text-base font-bold text-white tech-font">Bespoke Mechanical Engineering</h3>
+                    <p class="text-slate-300 text-xs font-light leading-relaxed">
+                        Αναλαμβάνουμε την πλήρη ανακατασκευή κινητήρων, την αντικατάσταση καδένας χρονισμού, την επισκευή της κυλινδροκεφαλής και την επίλυση χρόνιων μηχανικών προβλημάτων, χρησιμοποιώντας αποκλειστικά εξαρτήματα υψηλής αντοχής με γραπτή εγγύηση εργασιών.
+                    </p>
+                </div>
+                <span class="text-[10px] text-cyan-500 font-bold tracking-wider uppercase tech-font mt-4">Γενικές Επισκευές</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREMIUM REVIEWS SECTION -->
+<section id="reviews" class="py-24 max-w-7xl mx-auto px-4 border-b border-slate-900/60">
+
+    <!-- HEADER -->
+    <div class="text-center mb-14">
+        <h2 class="text-3xl md:text-4xl font-bold text-white">
+            Αξιολογήσεις Πελατών
+        </h2>
+        <p class="text-slate-400 mt-3 text-sm md:text-base">
+            Πραγματικές κριτικές από το Google
+        </p>
+
+        <div class="mt-6 inline-flex items-center gap-2 bg-slate-900/60 border border-slate-800 px-4 py-2 rounded-full">
+            <span class="text-amber-400 text-sm">★★★★★</span>
+            <span class="text-slate-300 text-sm font-medium">4.9 / 5 μέση αξιολόγηση</span>
+        </div>
+    </div>
+
+    <!-- GRID -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- CARD -->
+        <div class="group bg-slate-900/70 hover:bg-slate-900/90 border border-slate-800 hover:border-slate-600 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
+
+            <p class="text-slate-300 text-sm leading-relaxed">
+                “Εξαιρετική εξυπηρέτηση! Έλυσαν το πρόβλημα με το αυτοκίνητό μου πολύ γρήγορα. Επαγγελματισμός και άμεση ανταπόκριση.”
+            </p>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+                <div>
+                    <h4 class="text-white font-semibold text-sm">Chaker Mahouachi</h4>
+                    <span class="text-xs text-slate-400">Google Review</span>
+                </div>
+
+                <div class="text-amber-400 text-xs tracking-wider">
+                    ★★★★★
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD -->
+        <div class="group bg-slate-900/70 hover:bg-slate-900/90 border border-slate-800 hover:border-slate-600 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
+
+            <p class="text-slate-300 text-sm leading-relaxed">
+                “Επαγγελματίες με το νόημα! Έχω 2 αυτοκίνητα και τους εμπιστεύομαι απόλυτα. Πάντα άψογη δουλειά χωρίς εκπλήξεις.”
+            </p>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+                <div>
+                    <h4 class="text-white font-semibold text-sm">Yiannis Tsounakos</h4>
+                    <span class="text-xs text-slate-400">Google Review</span>
+                </div>
+
+                <div class="text-amber-400 text-xs">★★★★★</div>
+            </div>
+        </div>
+
+        <!-- CARD -->
+        <div class="group bg-slate-900/70 hover:bg-slate-900/90 border border-slate-800 hover:border-slate-600 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
+
+            <p class="text-slate-300 text-sm leading-relaxed">
+                “Πολύ καλό service για Smart. Μετά το rebuild το αυτοκίνητο δουλεύει άψογα και σταθερά.”
+            </p>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+                <div>
+                    <h4 class="text-white font-semibold text-sm">Πάρης</h4>
+                    <span class="text-xs text-slate-400">Smart Service</span>
+                </div>
+
+                <div class="text-amber-400 text-xs">★★★★★</div>
+            </div>
+        </div>
+
+        <!-- CARD -->
+        <div class="group bg-slate-900/70 hover:bg-slate-900/90 border border-slate-800 hover:border-slate-600 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
+
+            <p class="text-slate-300 text-sm leading-relaxed">
+                “Επαγγελματισμός, ευγένεια και πολύ καλή σχέση ποιότητας-τιμής. Από τα καλύτερα συνεργεία.”
+            </p>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+                <div>
+                    <h4 class="text-white font-semibold text-sm">Παναγιώτα Βάσση</h4>
+                    <span class="text-xs text-slate-400">Google Review</span>
+                </div>
+
+                <div class="text-amber-400 text-xs">★★★★★</div>
+            </div>
+        </div>
+
+        <!-- CARD -->
+        <div class="group bg-slate-900/70 hover:bg-slate-900/90 border border-slate-800 hover:border-slate-600 rounded-2xl p-6 transition-all duration-300 hover:-translate-y-1 shadow-lg">
+
+            <p class="text-slate-300 text-sm leading-relaxed">
+                “Έχω Smart Roadster και Smart 453. Πολύ καλοί μάστορες, σωστή διάγνωση χωρίς υπερβολές.”
+            </p>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex items-center justify-between">
+                <div>
+                    <h4 class="text-white font-semibold text-sm">Konstantinos Atmatzidis</h4>
+                    <span class="text-xs text-slate-400">Google Review</span>
+                </div>
+
+                <div class="text-amber-400 text-xs">★★★★★</div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- CONTACT & BOOKING SECTION -->
+    <section id="contact" class="py-20 max-w-7xl mx-auto px-4">
+        <div class="grid lg:grid-cols-2 gap-12">
+            <div class="space-y-6">
+                <div>
+                    <span class="text-xs font-bold text-amber-500 tracking-widest tech-font uppercase">// BOOK A PROTOCOL</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight tech-font">Προγραμματισμός Ραντεβού</h2>
+                </div>
+                <p class="text-slate-200 text-sm font-light leading-relaxed">
+                    Συμπληρώστε τα στοιχεία σας. Αν έχετε επιλέξει εργασίες ή συμπτώματα στο πάνω Dashboard, αυτά θα προστεθούν αυτόματα στο email επιβεβαίωσης ώστε να γνωρίζουμε ακριβώς τι χρειάζεται το όχημά σας.
+                </p>
+                <div class="space-y-3 tech-font text-xs">
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-phone text-cyan-400 w-4"></i> <span class="text-slate-300">21 3041 9102</span></div>
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-envelope text-cyan-400 w-4"></i> <span class="text-slate-300">info@bestservice.gr</span></div>
+                    <div class="flex items-center gap-3"><i class="fa-solid fa-clock text-cyan-400 w-4"></i> <span class="text-slate-300">Δευτέρα - Παρασκευή: 08:30 - 17:30</span></div>
+                </div>
+            </div>
+
+            <!-- ENHANCED FORM CONNECTED TO FORMSPREE BACKEND -->
+            <div class="bg-slate-900/80 border border-slate-800 p-6 rounded-2xl space-y-4 tech-font text-xs">
+                <!-- SUCCESS / ERROR NOTIFICATIONS -->
+                <div id="formStatusSuccess" class="hidden p-4 bg-emerald-950/80 border border-emerald-500 text-emerald-300 rounded-xl font-bold">
+                    <i class="fa-solid fa-circle-check mr-2"></i> Το αίτημα στάλθηκε επιτυχώς! Θα σας καλέσουμε σύντομα.
+                </div>
+                <div id="formStatusError" class="hidden p-4 bg-rose-950/80 border border-rose-500 text-rose-300 rounded-xl font-bold">
+                    <i class="fa-solid fa-circle-xmark mr-2"></i> Παρουσιάστηκε πρόβλημα. Δοκιμάστε ξανά.
+                </div>
+
+                <form id="appointmentForm" action="https://formspree.io/f/mqevnrqd" method="POST" class="space-y-4" onsubmit="handleFormSubmit(event)">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-slate-400 font-bold uppercase tracking-wider mb-2">Όνομα</label>
+                            <input type="text" name="Όνομα_Πελάτη" id="formName" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:border-cyan-500">
+                        </div>
+                        <div>
+                            <label class="block text-slate-400 font-bold uppercase tracking-wider mb-2">Τηλέφωνο</label>
+                            <input type="tel" name="Τηλέφωνο" id="formPhone" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:border-cyan-500">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-slate-400 font-bold uppercase tracking-wider mb-2">Μοντέλο Οχήματος</label>
+                        <input type="text" name="Μοντέλο_Αυτοκινήτου" id="formModel" placeholder="e.g. Smart Fortwo 451" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-slate-200 focus:outline-none focus:border-cyan-500">
+                    </div>
+
+                    <!-- HIDDEN FIELD FOR DYNAMIC DATA (KM, SYMPTOMS, SERVICES) -->
+                    <input type="hidden" name="Επιλεγμένες_Εργασίες_Και_Τηλεμετρία" id="hiddenDataField">
+
+                    <button type="submit" id="submitBtn" class="w-full py-4 bg-gradient-to-r from-cyan-500 to-blue-600 text-slate-950 font-bold uppercase tracking-widest rounded-xl shadow-lg transition hover:opacity-90 disabled:opacity-50">
+                        <i class="fa-solid fa-paper-plane mr-1"></i> Οριστικοποιηση Ραντεβου
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+<!-- LOCATION / MAP SECTION -->
+<section id="location" class="py-24 max-w-7xl mx-auto px-4">
+
+    <!-- HEADER -->
+    <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-white">
+            Βρείτε μας
+        </h2>
+        <p class="text-slate-400 mt-3 text-sm md:text-base">
+            Τζαβέλλα 61, Πειραιάς 185 33
+        </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!-- MAP -->
+        <div class="rounded-2xl overflow-hidden border border-slate-800 shadow-lg min-h-[420px]">
+            <iframe
+                src="https://www.google.com/maps?q=Τζαβέλλα%2061,%20Πειραιάς%20185%2033&output=embed"
+                class="w-full h-full min-h-[420px]"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+        <!-- INFO CARD -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-8 flex flex-col justify-between shadow-lg">
+
+            <div>
+                <h3 class="text-xl font-semibold text-white mb-6">
+                    Στοιχεία Επικοινωνίας
+                </h3>
+
+                <div class="space-y-4 text-sm text-slate-300">
+
+                    <div class="flex items-start gap-3">
+                        <span class="text-blue-400">📍</span>
+                        <p>
+                            <span class="text-white font-medium">Διεύθυνση:</span><br>
+                            Τζαβέλλα 61, Πειραιάς 185 33
+                        </p>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                        <span class="text-green-400">📞</span>
+                        <p>
+                            <span class="text-white font-medium">Τηλέφωνο:</span><br>
+                            21 3041 9102
+                        </p>
+                    </div>
+
+                    <div class="flex items-start gap-3">
+                        <span class="text-amber-400">🕒</span>
+                        <p>
+                            <span class="text-white font-medium">Ωράριο:</span><br>
+                            Δευ–Σαβ: 09:00 - 18:00
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- BUTTON -->
+            <div class="mt-8">
+                <a href="https://www.google.com/maps/search/?api=1&query=Τζαβέλλα%2061,%20Πειραιάς%20185%2033"
+                   target="_blank"
+                   class="inline-flex items-center justify-center w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 rounded-xl transition-all duration-300">
+                    Άνοιγμα στο Google Maps
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+    <script>
+        // Responsive Mobile Menu Toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (menuBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // 1. Εμφάνιση/Απόκρυψη του Custom Textarea
+        function toggleCustomSymptom() {
+            const select = document.getElementById('symptomInput');
+            const container = document.getElementById('customSymptomContainer');
+            if (select.value === 'custom') {
+                container.classList.remove('hidden');
+            } else {
+                container.classList.add('hidden');
+                document.getElementById('customSymptomInput').value = '';
+            }
+        }
+
+        // 2. Η Κύρια Συνάρτηση Διάγνωσης (Engine Rule)
+        function simulateUnifiedDiagnostics() {
+            const symptomSelect = document.getElementById('symptomInput').value;
+            let customText = document.getElementById('customSymptomInput').value.toLowerCase();
+            
+            // Αφαίρεση τόνων για βέλτιστο ταίριασμα
+            customText = customText.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+            
+            let cause = "Καμία ένδειξη επιλεγμένη...";
+            let action = "---";
+            let autoChecks = { oil: false, scan: false, ac: false, brakes: false };
+
+            if (symptomSelect === 'custom') {
+                if (customText.trim() === '') {
+                    cause = "Αναμονή περιγραφής...";
+                    action = "Παρακαλώ πληκτρολογήστε το σύμπτωμα για live διάγνωση.";
+                } 
+                // 1. ΛΑΔΙΑ / SERVICE / ΜΗΧΑΝΗ
+                else if (
+                    customText.includes('λαδ') || customText.includes('lad') || 
+                    customText.includes('oil') || customText.includes('διαρρο') || 
+                    customText.includes('diarro') || customText.includes('σταζει') || 
+                    customText.includes('stazei') || customText.includes('χανει') || 
+                    customText.includes('xanei') || customText.includes('καπν') || 
+                    customText.includes('kapn') || customText.includes('μηχαν') || 
+                    customText.includes('mixan') || customText.includes('μοτερ') || 
+                    customText.includes('moter') || customText.includes('ρεταρ') ||
+                    customText.includes('retar')
+                ) {
+                    cause = "Πιθανή απώλεια λίπανσης, φθορά φλαντζών, ή εσωτερική διαρροή στο κύκλωμα του κινητήρα.";
+                    action = "Έλεγχος στεγανότητας με UV, μέτρηση συμπίεσης & αντικατάσταση λιπαντικών/φίλτρου.";
+                    autoChecks.oil = true;
+                    autoChecks.scan = true;
+                } 
+                // 2. ΦΡΕΝΑ / ΑΣΦΑΛΕΙΑ
+                else if (
+                    customText.includes('φρεν') || customText.includes('fren') || 
+                    customText.includes('τακακ') || customText.includes('takak') || 
+                    customText.includes('σφυρι') || customText.includes('sfyri') || 
+                    customText.includes('δισκ') || customText.includes('disk') || 
+                    customText.includes('τρεμ') || customText.includes('trem') || 
+                    customText.includes('τιμον') || customText.includes('timon') || 
+                    customText.includes('κοκκαλ') || customText.includes('kokal')
+                ) {
+                    cause = "Οριακή μείωση του πάχους των υλικών τριβής (τακάκια) ή στρέβλωση στους εμπρός δίσκους.";
+                    action = "Ψηφιακός έλεγχος πάχους με μικρόμετρο και άμεση αντικατάσταση σε τακάκια/δίσκους.";
+                    autoChecks.brakes = true;
+                } 
+                // 3. AIR CONDITION / ΨΥΞΗ / ΜΥΡΩΔΙΕΣ
+                else if (
+                    customText.includes('air') || customText.includes('ac') || 
+                    customText.includes('κλιματ') || customText.includes('klimat') || 
+                    customText.includes('ζεστ') || customText.includes('zest') || 
+                    customText.includes('μυριζ') || customText.includes('myriz') || 
+                    customText.includes('βοθρ') || customText.includes('vothr') || 
+                    customText.includes('ανεμιστ') || customText.includes('anemist') || 
+                    customText.includes('ψυξ') || customText.includes('psyx') ||
+                    customText.includes('οσμη') || customText.includes('osmi')
+                ) {
+                    cause = "Πτώση πίεσης στο κύκλωμα ψύξης, παλαιωμένο φρέον ή ανάπτυξη μυκήτων στο φίλτρο καμπίνας.";
+                    action = "Διαδικασία Vacuum Test για διαρροές, πλήρωση με νέο οικολογικό φρέον & απολύμανση.";
+                    autoChecks.ac = true;
+                } 
+                // 4. FALLBACK
+                else {
+                    cause = "Καταγραφή custom συμπτώματος. Απαιτείται ψηφιακός έλεγχος εγκεφάλων.";
+                    action = "Σύνδεση στην εργοστασιακή θύρα OBD για ανάγνωση ενεργών και ιστορικών σφαλμάτων.";
+                    autoChecks.scan = true;
+                }
+            } else {
+                if (symptomSelect === 'smoke') {
+                    cause = "Φθορά τσιμουχών βαλβίδων ή εσωτερική διαρροή λαδιού από τον άξονα του Turbocharger.";
+                    action = "Έλεγχος πιέσεων υπερπλήρωσης & ανακατασκευή/επισκευή τουρμπίνας.";
+                    autoChecks.scan = true; autoChecks.oil = true;
+                } else if (symptomSelect === 'checkEngine') {
+                    cause = "Δυσλειτουργία πολλαπλασιαστή, φθαρμένα μπουζί ή σφάλμα αισθητήρα O2 (Λάμδα).";
+                    action = "Σύνδεση με διαγνωστικό OBD για ανάγνωση fault codes (DTCs).";
+                    autoChecks.scan = true;
+                } else if (symptomSelect === 'ac') {
+                    cause = "Χαμηλή στάθμη ψυκτικού υγρού (Freon) ή φραγμένο φίλτρο καμπίνας.";
+                    action = "Vacuum test, πλήρωση φρέον R134a & απολύμανση αεραγωγών.";
+                    autoChecks.ac = true;
+                } else if (symptomSelect === 'brakes') {
+                    cause = "Οριακή φθορά στα τακάκια ή στρεβλωμένοι (στραβοί) εμπρός δίσκοι φρένων.";
+                    action = "Ψηφιακή μέτρηση με μικρόμετρο και άμεση αντικατάσταση σε τακάκια.";
+                    autoChecks.brakes = true;
+                } else if (symptomSelect === 'gears') {
+                    cause = "Απώλεια εργοστασιακού calibration στον ηλεκτρονικό actuator συμπλέκτη του Smart.";
+                    action = "Καθαρισμός, λίπανση πείρων & ηλεκτρονική εκμάθηση (re-learn) μέσω OEM λογισμικού.";
+                    autoChecks.scan = true;
+                }
+            }
+
+            // Ενημέρωση UI
+            document.getElementById('diagCause').textContent = cause;
+            document.getElementById('diagAction').textContent = action;
+
+            document.getElementById('check-oil').checked = autoChecks.oil;
+            document.getElementById('check-scan').checked = autoChecks.scan;
+            document.getElementById('check-ac').checked = autoChecks.ac;
+            document.getElementById('check-brakes').checked = autoChecks.brakes;
+
+            recalculateUnifiedTotals();
+        }
+
+        // 3. Υπολογισμός Συνόλων & Τιμών
+        function recalculateUnifiedTotals() {
+            let total = 0;
+            let time = 0;
+            const checkboxes = document.querySelectorAll('.service-check');
+            
+            checkboxes.forEach(box => {
+                if (box.checked) {
+                    total += parseInt(box.value);
+                    time += parseInt(box.getAttribute('data-time'));
+                    box.closest('label').classList.add('border-cyan-500', 'bg-cyan-950/20');
+                } else {
+                    box.closest('label').classList.remove('border-cyan-500', 'bg-cyan-950/20');
+                }
+            });
+
+            document.getElementById('calcTotal').textContent = total + '€';
+            document.getElementById('calcTime').textContent = time + ' λεπτά';
+        }
+
+        // 4. Διαχείριση των Sliders (Χιλιόμετρα & Ημερομηνία)
+        function handleUnifiedLeftChange() {
+            const km = document.getElementById('kmSlider').value;
+            document.getElementById('kmDisplay').textContent = parseInt(km).toLocaleString('el-GR') + ' χλμ';
+            
+            // Αλλαγή φθοράς φρένων ανάλογα με τα χλμ
+            let brakeLife = Math.max(100 - Math.floor(km / 250), 5);
+            document.getElementById('brakeStatus').textContent = brakeLife + '%';
+            document.getElementById('brakeBar').style.width = brakeLife + '%';
+            
+            // Απόσταση ακινητοποίησης
+            let distance = 12 + Math.floor((100 - brakeLife) / 5);
+            document.getElementById('radarDistanceText').textContent = distance + 'μ';
+
+            // Υπολογισμός countdown ημερών αν έχει επιλεχθεί ημερομηνία
+            const dateInput = document.getElementById('lastServiceDate').value;
+            const countdownDisplay = document.getElementById('countdownDisplay');
+            if (dateInput) {
+                const lastService = new Date(dateInput);
+                const nextService = new Date(lastService.setFullYear(lastService.getFullYear() + 1));
+                const today = new Date();
+                const diffTime = nextService - today;
+                const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+                
+                if (diffDays > 0) {
+                    countdownDisplay.textContent = `Επόμενο Service σε: ${diffDays} ημέρες`;
+                    countdownDisplay.className = "text-cyan-400 font-black";
+                } else {
+                    countdownDisplay.textContent = `Service Εκπρόθεσμο κατά ${Math.abs(diffDays)} ημέρες!`;
+                    countdownDisplay.className = "text-rose-400 font-black animate-pulse";
+                }
+            } else {
+                countdownDisplay.textContent = "---";
+                countdownDisplay.className = "text-slate-500";
+            }
+        }
+
+        // 5. Επαναφορά Κεντρικού Dashboard
+        function resetUnifiedCalculator() {
+    document.getElementById('symptomInput').value = 'none';
+    document.getElementById('customSymptomInput').value = '';
+    document.getElementById('kmSlider').value = 10000;
+    document.getElementById('lastServiceDate').value = '';
+
+    toggleCustomSymptom();
+    simulateUnifiedDiagnostics();
+    handleUnifiedLeftChange();
+
+    // reset checkboxes UI state explicitly
+    document.querySelectorAll('.service-check').forEach(cb => {
+        cb.checked = false;
+        cb.closest('label').classList.remove('border-cyan-500', 'bg-cyan-950/20');
+    });
+
+    document.getElementById('calcTotal').textContent = '0€';
+    document.getElementById('calcTime').textContent = '0 λεπτά';
+}
+
+ // BACKGROUND FORM SUBMISSION LOGIC
+       async function handleFormSubmit(event) {
+    event.preventDefault();
+
+    const form = event.target;
+    const submitBtn = document.getElementById('submitBtn');
+    const successBox = document.getElementById('formStatusSuccess');
+    const errorBox = document.getElementById('formStatusError');
+
+    submitBtn.disabled = true;
+    successBox.classList.add('hidden');
+    errorBox.classList.add('hidden');
+
+    try {
+        // --- TELEMETRY BUILD ---
+        const symptomSelect = document.getElementById('symptomInput');
+        const selectedSymptomText = symptomSelect.options[symptomSelect.selectedIndex].text;
+        const currentKm = document.getElementById('kmSlider').value;
+        const totalCost = document.getElementById('calcTotal').innerText;
+
+        let selectedServices = [];
+        document.querySelectorAll('.service-check:checked').forEach(c => {
+            selectedServices.push(c.getAttribute('data-name'));
+        });
+
+        const telemetryString =
+            `Χιλιόμετρα: ${Number(currentKm).toLocaleString('el-GR')} | ` +
+            `Σύμπτωμα: ${symptomSelect.value !== 'none' ? selectedSymptomText : 'Κανένα'} | ` +
+            `Εργασίες: ${selectedServices.length ? selectedServices.join(', ') : 'Γενικός Έλεγχος'} | ` +
+            `Σύνολο: ${totalCost}`;
+
+        document.getElementById('hiddenDataField').value = telemetryString;
+
+        // --- SEND ---
+        const response = await fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: {
+                'Accept': 'application/json'
+            }
+        });
+
+        const data = await response.json().catch(() => ({}));
+
+        if (response.ok) {
+            successBox.classList.remove('hidden');
+            form.reset();
+            resetUnifiedCalculator();
+        } else {
+            console.error("Formspree error:", data);
+            errorBox.classList.remove('hidden');
+        }
+
+    } catch (err) {
+        console.error("Network error:", err);
+        errorBox.classList.remove('hidden');
+    } finally {
+        submitBtn.disabled = false;
+    }
+}
+
+
+        // Αρχική εκτέλεση μόλις φορτώσει η σελίδα
+        window.onload = function() {
+            handleUnifiedLeftChange();
+        };
+    </script>
+</body>
+</html>
